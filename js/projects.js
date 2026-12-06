@@ -108,6 +108,28 @@ const PROJECTS = [
         icon: 'fas fa-user-check'
     },
     {
+        id: 'vehicle-service-center',
+        title: 'Vehicle Service Center Management',
+        subtitle: 'Custom Odoo Module',
+        category: 'odoo',
+        badge: 'VS',
+        version: 'Odoo 18',
+        status: 'Completed',
+        role: 'Odoo Developer',
+        client: null,
+        description: 'Custom module that takes each vehicle service job from intake to invoice: open a job card, choose the services, track the work through completion and verification, then bill the customer.',
+        highlights: [
+            'Job cards for each vehicle, with the required services selected on the card',
+            'Start Work → Complete → Verify workflow that moves each job card through its stages',
+            'Invoice created directly from the verified job card',
+            'Developed and run on Odoo 18 in a Linux (WSL) environment'
+        ],
+        tags: ['Python', 'XML', 'PostgreSQL', 'Invoicing', 'Linux (WSL)'],
+        link: null,
+        image: null,
+        icon: 'fas fa-car'
+    },
+    {
         id: 'school-management',
         title: 'School Management Module',
         subtitle: 'Custom Odoo Module',

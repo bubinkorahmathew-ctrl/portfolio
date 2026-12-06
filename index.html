@@ -438,14 +438,25 @@
             </div>
             <div class="projects-grid" id="projects-container" role="tabpanel" aria-labelledby="tab-all" aria-live="polite">
                 <!-- BUILD:PROJECT-CARDS -->
-                <article class="project-card light-card hover-lift slide-up" data-category="odoo">
-                    <div class="project-media"><div class="project-placeholder cat-odoo" aria-hidden="true"><i class="fas fa-file-contract"></i><span>MV</span></div>
+                <article class="project-card light-card hover-lift slide-up" data-category="odoo erp-pos products">
+                    <div class="project-media"><div class="project-placeholder cat-odoo" aria-hidden="true"><i class="fas fa-pizza-slice"></i><span>PZ</span></div>
+                    <div class="project-version"><i class="fas fa-cube"></i> Odoo 20</div>
+                    <div class="project-badge status-done">Completed</div></div>
+                    <h3>Pizza Restaurant POS Suite</h3>
+                    <p class="project-subtitle">Custom Odoo POS Product – 7 Modules</p>
+                    <p class="project-desc">One Odoo 20 Community system for a pizza restaurant, from the counter to the kitchen to the books: dine-in, takeaway, delivery and online orders, a live kitchen screen, recipe-based stock and CRM in a single install.</p>
+                    <ul class="project-highlights"><li>Order modes for dine-in (with guest count), takeaway, delivery and online, each with its own stock location</li><li>Live kitchen display with colour-coded tickets and prep status for POS and online orders</li><li>Webhook endpoint that brings delivery-app orders (HungerStation, Jahez, Keeta, Talabat) straight into POS, kitchen, stock and CRM</li><li>Recipes (kit BoMs) deduct dough, cheese and toppings on every sale; CRM tracks repeat customers; 15% VAT and branch sales reports</li></ul>
+                    <div class="project-tags"><span class="tag">Python</span><span class="tag">OWL / JavaScript</span><span class="tag">Odoo POS</span><span class="tag">MRP</span><span class="tag">Webhooks</span><span class="tag">PostgreSQL</span></div>
+                    <div class="project-role"><i class="fas fa-user-tie"></i> Odoo Developer</div>
+                </article>
+                <article class="project-card light-card hover-lift slide-up" data-category="odoo erp-pos">
+                    <div class="project-media"><div class="project-placeholder cat-odoo" aria-hidden="true"><i class="fas fa-file-contract"></i><span>PV</span></div>
                     <div class="project-version"><i class="fas fa-cube"></i> Odoo 20</div>
                     <div class="project-badge status-done">Completed</div></div>
                     <h3>Multi-Vendor Purchase &amp; Export Procurement</h3>
-                    <p class="project-subtitle">Custom Odoo Module – Final Project, BTRAC Odoo Development Training</p>
-                    <p class="project-desc">Customised the Odoo Purchase app so one RFQ can go to many vendors at once and be compared side by side. An approval popup picks the winning vendor and turns the RFQ into a PO. Domestic and Export orders each get their own numbering, shipping details and landed cost.</p>
-                    <ul class="project-highlights"><li>Multi-vendor RFQs: one email per vendor, with each vendor&#39;s quote, sent status and delivery days tracked on the RFQ</li><li>Approve Vendor wizard (TransientModel) converts the RFQ to a PO and can&#39;t be bypassed through the normal Confirm button</li><li>Separate DOM/ and EXP/ numbering with ir.sequence; Export orders require Incoterm, ports and country of origin, and calculate the landed cost including customs duty, freight and insurance</li><li>QWeb PDF printouts for Domestic and Export POs, plus an RFQ Comparison report (list, pivot, graph); 11 automated tests passing</li></ul>
+                    <p class="project-subtitle">Custom Odoo Module – Final Project, BTRAC Odoo Training</p>
+                    <p class="project-desc">Customised Odoo Purchase so one RFQ is e-mailed to many vendors, their quotes are compared, and an approval popup awards the winner and converts the RFQ into a PO. Domestic and Export orders get their own numbering, shipping data and landed cost.</p>
+                    <ul class="project-highlights"><li>One RFQ sent to every vendor, with each vendor&#39;s quote, sent status and delivery days tracked</li><li>Approve Vendor wizard converts the RFQ to a PO and cannot be bypassed by the normal Confirm button</li><li>Separate DOM/ and EXP/ sequences; Export orders require Incoterm, ports and country of origin and calculate the landed cost (freight, customs duty, insurance)</li><li>Domestic and Export QWeb PDF printouts, an RFQ comparison report (pivot/graph) and 11 automated tests</li></ul>
                     <div class="project-tags"><span class="tag">Python</span><span class="tag">ORM</span><span class="tag">Wizards</span><span class="tag">ir.sequence</span><span class="tag">QWeb</span><span class="tag">PostgreSQL</span></div>
                     <div class="project-role"><i class="fas fa-user-tie"></i> Odoo Developer</div>
                 </article>
@@ -469,17 +480,6 @@
                     <p class="project-desc">Application intake module linked to the CRM pipeline, with strict server-side validation and stage-based record locking.</p>
                     <ul class="project-highlights"><li>Validation with @api.constrains + regex for email, phone, date of birth, PAN and Aadhaar</li><li>Fields lock as a record moves through its stages</li></ul>
                     <div class="project-tags"><span class="tag">Python</span><span class="tag">ORM</span><span class="tag">Regex</span></div>
-                    <div class="project-role"><i class="fas fa-user-tie"></i> Odoo Developer</div>
-                </article>
-                <article class="project-card light-card hover-lift slide-up" data-category="odoo">
-                    <div class="project-media"><div class="project-placeholder cat-odoo" aria-hidden="true"><i class="fas fa-pizza-slice"></i><span>PR</span></div>
-                    <div class="project-version"><i class="fas fa-cube"></i> Odoo 20</div>
-                    <div class="project-badge status-dev">In Development</div></div>
-                    <h3>Pizza Restaurant Suite</h3>
-                    <p class="project-subtitle">POS, Kitchen Display &amp; Recipes</p>
-                    <p class="project-desc">Customised Odoo POS and Kitchen Display System for a pizza restaurant, with recipe-driven stock control and CRM.</p>
-                    <ul class="project-highlights"><li>Recipe management with Bills of Materials</li><li>Automatic ingredient deduction from inventory after each sale</li><li>Customised POS and Kitchen Display System, plus CRM</li></ul>
-                    <div class="project-tags"><span class="tag">POS</span><span class="tag">KDS</span><span class="tag">MRP/BoM</span><span class="tag">Inventory</span><span class="tag">OWL</span></div>
                     <div class="project-role"><i class="fas fa-user-tie"></i> Odoo Developer</div>
                 </article>
                 <article class="project-card light-card hover-lift slide-up" data-category="odoo">

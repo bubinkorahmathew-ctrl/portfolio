@@ -85,7 +85,7 @@ function renderProjects(projects) {
     const container = document.getElementById('projects-container');
     container.innerHTML = projects.map(projectCardHTML).join('');
     container.querySelectorAll('.project-card').forEach(card => {
-        card.hidden = activeFilter !== 'all' && card.dataset.category !== activeFilter;
+        card.hidden = activeFilter !== 'all' && !card.dataset.category.split(' ').includes(activeFilter);
         observer.observe(card);
     });
 }
@@ -98,7 +98,7 @@ function filterProjects(category) {
     const run = ++filterRun;
     activeFilter = category;
     const cards = document.querySelectorAll('#projects-container .project-card');
-    const matches = card => category === 'all' || card.dataset.category === category;
+    const matches = card => category === 'all' || card.dataset.category.split(' ').includes(category);
 
     cards.forEach(card => {
         if (!matches(card)) card.classList.add('is-filtered');

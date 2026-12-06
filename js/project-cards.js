@@ -39,10 +39,11 @@ function projectCardHTML(rawProject) {
     const statusClass = STATUS_CLASSES[(project.status || '').toLowerCase()] || 'status-done';
     const liveDot = statusClass === 'status-live' ? '<span class="live-dot"></span> ' : '';
     const highlights = (project.highlights || []).filter(h => h && !h.includes('[PLACEHOLDER'));
+    const categories = [].concat(project.category);
 
     const media = project.image
         ? `<img src="${escapeHtml(project.image)}" alt="${escapeHtml(project.title)} screenshot" loading="lazy">`
-        : `<div class="project-placeholder cat-${escapeHtml(project.category)}" aria-hidden="true"><i class="${escapeHtml(project.icon || 'fas fa-project-diagram')}"></i><span>${escapeHtml(getInitials(project.title))}</span></div>`;
+        : `<div class="project-placeholder cat-${escapeHtml(categories[0])}" aria-hidden="true"><i class="${escapeHtml(project.icon || 'fas fa-project-diagram')}"></i><span>${escapeHtml(project.badge || getInitials(project.title))}</span></div>`;
 
     const footer = project.link
         ? `<a href="${escapeHtml(project.link.url)}" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> ${escapeHtml(project.link.label || 'View Project')}<span class="sr-only"> (opens in a new tab)</span></a>`
@@ -62,7 +63,7 @@ function projectCardHTML(rawProject) {
         footer
     ].filter(Boolean);
 
-    return `<article class="project-card light-card hover-lift slide-up" data-category="${escapeHtml(project.category)}">\n    ${parts.join('\n    ')}\n</article>`;
+    return `<article class="project-card light-card hover-lift slide-up" data-category="${escapeHtml(categories.join(' '))}">\n    ${parts.join('\n    ')}\n</article>`;
 }
 
 function projectTabsHTML(categories) {

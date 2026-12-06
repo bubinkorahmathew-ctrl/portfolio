@@ -3,7 +3,9 @@
 // To add/edit a project, change this array, then run `node scripts/build-projects.js`
 // to regenerate the static cards in index.html (the browser also uses this file for filters).
 //
-// category: odoo | products | erp-pos | websites | infra
+// category: odoo | products | erp-pos | websites | infra — or an array to show under several filters
+//           (the first one sets the placeholder colour)
+// badge:    optional 2-letter placeholder badge; defaults to the title's initials
 // version:  optional Odoo version badge, e.g. 'Odoo 20'
 // status:   Live | In Development | Beta | Delivered | Completed
 // link:     { label, url } or null (null → no button, role is shown instead)
@@ -22,20 +24,43 @@ const PROJECT_CATEGORIES = [
 const PROJECTS = [
     // ---------- ODOO DEVELOPMENT ----------
     {
-        id: 'multi-vendor-purchase',
-        title: 'Multi-Vendor Purchase & Export Procurement',
-        subtitle: 'Custom Odoo Module – Final Project, BTRAC Odoo Development Training',
-        category: 'odoo',
+        id: 'pizza-restaurant-pos',
+        title: 'Pizza Restaurant POS Suite',
+        subtitle: 'Custom Odoo POS Product – 7 Modules',
+        category: ['odoo', 'erp-pos', 'products'],
+        badge: 'PZ',
         version: 'Odoo 20',
         status: 'Completed',
         role: 'Odoo Developer',
         client: null,
-        description: 'Customised the Odoo Purchase app so one RFQ can go to many vendors at once and be compared side by side. An approval popup picks the winning vendor and turns the RFQ into a PO. Domestic and Export orders each get their own numbering, shipping details and landed cost.',
+        description: 'One Odoo 20 Community system for a pizza restaurant, from the counter to the kitchen to the books: dine-in, takeaway, delivery and online orders, a live kitchen screen, recipe-based stock and CRM in a single install.',
         highlights: [
-            'Multi-vendor RFQs: one email per vendor, with each vendor\'s quote, sent status and delivery days tracked on the RFQ',
-            'Approve Vendor wizard (TransientModel) converts the RFQ to a PO and can\'t be bypassed through the normal Confirm button',
-            'Separate DOM/ and EXP/ numbering with ir.sequence; Export orders require Incoterm, ports and country of origin, and calculate the landed cost including customs duty, freight and insurance',
-            'QWeb PDF printouts for Domestic and Export POs, plus an RFQ Comparison report (list, pivot, graph); 11 automated tests passing'
+            'Order modes for dine-in (with guest count), takeaway, delivery and online, each with its own stock location',
+            'Live kitchen display with colour-coded tickets and prep status for POS and online orders',
+            'Webhook endpoint that brings delivery-app orders (HungerStation, Jahez, Keeta, Talabat) straight into POS, kitchen, stock and CRM',
+            'Recipes (kit BoMs) deduct dough, cheese and toppings on every sale; CRM tracks repeat customers; 15% VAT and branch sales reports'
+        ],
+        tags: ['Python', 'OWL / JavaScript', 'Odoo POS', 'MRP', 'Webhooks', 'PostgreSQL'],
+        link: null, // TODO: add a public GitHub repo link when available
+        image: null,
+        icon: 'fas fa-pizza-slice'
+    },
+    {
+        id: 'multi-vendor-purchase',
+        title: 'Multi-Vendor Purchase & Export Procurement',
+        subtitle: 'Custom Odoo Module – Final Project, BTRAC Odoo Training',
+        category: ['odoo', 'erp-pos'],
+        badge: 'PV',
+        version: 'Odoo 20',
+        status: 'Completed',
+        role: 'Odoo Developer',
+        client: null,
+        description: 'Customised Odoo Purchase so one RFQ is e-mailed to many vendors, their quotes are compared, and an approval popup awards the winner and converts the RFQ into a PO. Domestic and Export orders get their own numbering, shipping data and landed cost.',
+        highlights: [
+            "One RFQ sent to every vendor, with each vendor's quote, sent status and delivery days tracked",
+            'Approve Vendor wizard converts the RFQ to a PO and cannot be bypassed by the normal Confirm button',
+            'Separate DOM/ and EXP/ sequences; Export orders require Incoterm, ports and country of origin and calculate the landed cost (freight, customs duty, insurance)',
+            'Domestic and Export QWeb PDF printouts, an RFQ comparison report (pivot/graph) and 11 automated tests'
         ],
         tags: ['Python', 'ORM', 'Wizards', 'ir.sequence', 'QWeb', 'PostgreSQL'],
         link: null, // TODO: link to a public GitHub repo with only the module code (the project report contains personal contact details)
@@ -81,26 +106,6 @@ const PROJECTS = [
         link: null,
         image: null,
         icon: 'fas fa-user-check'
-    },
-    {
-        id: 'pizza-restaurant-suite',
-        title: 'Pizza Restaurant Suite',
-        subtitle: 'POS, Kitchen Display & Recipes',
-        category: 'odoo',
-        version: 'Odoo 20',
-        status: 'In Development',
-        role: 'Odoo Developer',
-        client: null,
-        description: 'Customised Odoo POS and Kitchen Display System for a pizza restaurant, with recipe-driven stock control and CRM.',
-        highlights: [
-            'Recipe management with Bills of Materials',
-            'Automatic ingredient deduction from inventory after each sale',
-            'Customised POS and Kitchen Display System, plus CRM'
-        ],
-        tags: ['POS', 'KDS', 'MRP/BoM', 'Inventory', 'OWL'],
-        link: null,
-        image: null,
-        icon: 'fas fa-pizza-slice'
     },
     {
         id: 'school-management',

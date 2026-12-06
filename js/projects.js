@@ -22,6 +22,27 @@ const PROJECT_CATEGORIES = [
 const PROJECTS = [
     // ---------- ODOO DEVELOPMENT ----------
     {
+        id: 'multi-vendor-purchase',
+        title: 'Multi-Vendor Purchase & Export Procurement',
+        subtitle: 'Custom Odoo Module – Final Project, BTRAC Odoo Development Training',
+        category: 'odoo',
+        version: 'Odoo 20',
+        status: 'Completed',
+        role: 'Odoo Developer',
+        client: null,
+        description: 'Customised the Odoo Purchase app so one RFQ can go to many vendors at once and be compared side by side. An approval popup picks the winning vendor and turns the RFQ into a PO. Domestic and Export orders each get their own numbering, shipping details and landed cost.',
+        highlights: [
+            'Multi-vendor RFQs: one email per vendor, with each vendor\'s quote, sent status and delivery days tracked on the RFQ',
+            'Approve Vendor wizard (TransientModel) converts the RFQ to a PO and can\'t be bypassed through the normal Confirm button',
+            'Separate DOM/ and EXP/ numbering with ir.sequence; Export orders require Incoterm, ports and country of origin, and calculate the landed cost including customs duty, freight and insurance',
+            'QWeb PDF printouts for Domestic and Export POs, plus an RFQ Comparison report (list, pivot, graph); 11 automated tests passing'
+        ],
+        tags: ['Python', 'ORM', 'Wizards', 'ir.sequence', 'QWeb', 'PostgreSQL'],
+        link: null, // TODO: link to a public GitHub repo with only the module code (the project report contains personal contact details)
+        image: null,
+        icon: 'fas fa-file-contract'
+    },
+    {
         id: 'hospital-management',
         title: 'Hospital Management System',
         subtitle: 'Custom Odoo Module',

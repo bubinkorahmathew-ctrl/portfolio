@@ -306,7 +306,7 @@
                     <div class="journey-content light-card">
                         <span class="timeline-date">Sep – Dec 2026</span>
                         <h3>Odoo Development Training</h3>
-                        <p>4-month Odoo Development Training Program at Betrac Academy, Kannur, Kerala, India.</p>
+                        <p>4-month Odoo Development Training Program at BTRAC (Business Technology Research &amp; Analytics Centre), Kannur, Kerala, India. Final project: Multi-Vendor Purchase &amp; Export Procurement module (Odoo 20).</p>
                     </div>
                 </li>
                 <li class="journey-item slide-up">
@@ -331,6 +331,8 @@
                 <li>Inventory</li>
                 <li>Sales</li>
                 <li>Purchase</li>
+                <li>Wizards</li>
+                <li>Automated Testing</li>
             </ul>
         </section>
         </div>
@@ -360,7 +362,7 @@
                         <div class="service-card light-card">
                             <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
                             <h3>Odoo Development Training Program</h3>
-                            <p>Betrac Academy, Kannur, Kerala<br><strong class="qual-year">Sep 2026 – Dec 2026</strong></p>
+                            <p>BTRAC (Business Technology Research &amp; Analytics Centre), Kannur, Kerala<br><strong class="qual-year">Sep 2026 – Dec 2026</strong></p>
                         </div>
                     </div>
                 </div>
@@ -436,6 +438,17 @@
             </div>
             <div class="projects-grid" id="projects-container" role="tabpanel" aria-labelledby="tab-all" aria-live="polite">
                 <!-- BUILD:PROJECT-CARDS -->
+                <article class="project-card light-card hover-lift slide-up" data-category="odoo">
+                    <div class="project-media"><div class="project-placeholder cat-odoo" aria-hidden="true"><i class="fas fa-file-contract"></i><span>MV</span></div>
+                    <div class="project-version"><i class="fas fa-cube"></i> Odoo 20</div>
+                    <div class="project-badge status-done">Completed</div></div>
+                    <h3>Multi-Vendor Purchase &amp; Export Procurement</h3>
+                    <p class="project-subtitle">Custom Odoo Module – Final Project, BTRAC Odoo Development Training</p>
+                    <p class="project-desc">Customised the Odoo Purchase app so one RFQ can go to many vendors at once and be compared side by side. An approval popup picks the winning vendor and turns the RFQ into a PO. Domestic and Export orders each get their own numbering, shipping details and landed cost.</p>
+                    <ul class="project-highlights"><li>Multi-vendor RFQs: one email per vendor, with each vendor&#39;s quote, sent status and delivery days tracked on the RFQ</li><li>Approve Vendor wizard (TransientModel) converts the RFQ to a PO and can&#39;t be bypassed through the normal Confirm button</li><li>Separate DOM/ and EXP/ numbering with ir.sequence; Export orders require Incoterm, ports and country of origin, and calculate the landed cost including customs duty, freight and insurance</li><li>QWeb PDF printouts for Domestic and Export POs, plus an RFQ Comparison report (list, pivot, graph); 11 automated tests passing</li></ul>
+                    <div class="project-tags"><span class="tag">Python</span><span class="tag">ORM</span><span class="tag">Wizards</span><span class="tag">ir.sequence</span><span class="tag">QWeb</span><span class="tag">PostgreSQL</span></div>
+                    <div class="project-role"><i class="fas fa-user-tie"></i> Odoo Developer</div>
+                </article>
                 <article class="project-card light-card hover-lift slide-up" data-category="odoo">
                     <div class="project-media"><div class="project-placeholder cat-odoo" aria-hidden="true"><i class="fas fa-hospital"></i><span>HM</span></div>
                     <div class="project-version"><i class="fas fa-cube"></i> Odoo 20</div>
